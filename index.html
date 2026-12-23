@@ -10,6 +10,7 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
     />
     <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
   </head>
   <body>
     <!-- CABEÇALHO -->
@@ -81,7 +82,9 @@
       <section class="servicos" id="servicos">
         <div class="container">
           <h2>Nossos serviços</h2>
+
           <div class="cards">
+            <!-- Instalações -->
             <article class="card">
               <svg class="card-icone" viewBox="0 0 24 24" aria-hidden="true">
                 <rect x="2" y="4" width="20" height="9" rx="2" />
@@ -92,8 +95,12 @@
                 Instalação do aparelho novo ou mudança do que você já tem para
                 outro lugar.
               </p>
+              <a href="#trabalhos" class="card-link" data-filtro="instalacao"
+                >Ver instalações</a
+              >
             </article>
 
+            <!-- Manutenções -->
             <article class="card">
               <svg class="card-icone" viewBox="0 0 24 24" aria-hidden="true">
                 <path
@@ -105,8 +112,12 @@
                 Para quando o ar não gela, pinga, faz barulho ou parou de
                 funcionar.
               </p>
+              <a href="#trabalhos" class="card-link" data-filtro="manutencao"
+                >Ver manutenções</a
+              >
             </article>
 
+            <!-- Higienização -->
             <article class="card">
               <svg class="card-icone" viewBox="0 0 24 24" aria-hidden="true">
                 <path
@@ -116,8 +127,12 @@
               </svg>
               <h3>Higienização</h3>
               <p>Limpeza do aparelho para tirar poeira, mofo e mau cheiro.</p>
+              <a href="#trabalhos" class="card-link" data-filtro="higienizacao"
+                >Ver higienizações</a
+              >
             </article>
 
+            <!-- Infraestrutura -->
             <article class="card">
               <svg class="card-icone" viewBox="0 0 24 24" aria-hidden="true">
                 <path
@@ -129,7 +144,84 @@
                 Tubulação, dreno e parte elétrica prontos antes de o aparelho
                 chegar.
               </p>
+              <a
+                href="#trabalhos"
+                class="card-link"
+                data-filtro="infraestrutura"
+                >Ver infraestrutura</a
+              >
             </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- TRABALHOS -->
+      <section class="trabalhos" id="trabalhos">
+        <div class="container">
+          <h2>Trabalhos feitos</h2>
+
+          <!-- Botões de Filtro -->
+          <div class="filtros">
+            <button type="button" data-filtro="todos" aria-pressed="true">
+              Todos
+            </button>
+
+            <button type="button" data-filtro="instalacao" aria-pressed="false">
+              Instalação
+            </button>
+
+            <button type="button" data-filtro="manutencao" aria-pressed="false">
+              Manutenção
+            </button>
+
+            <button
+              type="button"
+              data-filtro="higienizacao"
+              aria-pressed="false"
+            >
+              Higienização
+            </button>
+
+            <button
+              type="button"
+              data-filtro="infraestrutura"
+              aria-pressed="false"
+            >
+              Infraestrutura
+            </button>
+          </div>
+
+          <!-- Fotos dos filtros -->
+          <div class="galeria">
+            <figure class="trabalho" data-servico="instalacao">
+              <div class="foto-vazia">Foto em breve</div>
+              <figcaption>Instalação</figcaption>
+            </figure>
+
+            <figure class="trabalho" data-servico="higienizacao">
+              <div class="foto-vazia">Foto em breve</div>
+              <figcaption>Higienização</figcaption>
+            </figure>
+
+            <figure class="trabalho" data-servico="manutencao">
+              <div class="foto-vazia">Foto em breve</div>
+              <figcaption>Manutenção</figcaption>
+            </figure>
+
+            <figure class="trabalho" data-servico="infraestrutura">
+              <div class="foto-vazia">Foto em breve</div>
+              <figcaption>Infraestrutura</figcaption>
+            </figure>
+
+            <figure class="trabalho" data-servico="instalacao">
+              <div class="foto-vazia">Foto em breve</div>
+              <figcaption>Instalação</figcaption>
+            </figure>
+
+            <figure class="trabalho" data-servico="higienizacao">
+              <div class="foto-vazia">Foto em breve</div>
+              <figcaption>Higienização</figcaption>
+            </figure>
           </div>
         </div>
       </section>
@@ -144,6 +236,7 @@
               foto do aparelho ou do local.
             </p>
           </div>
+
           <div class="contato-botoes">
             <a
               href="https://wa.me/5548992111468?text=Oi%2C%20Beto!%20Quero%20um%20or%C3%A7amento."

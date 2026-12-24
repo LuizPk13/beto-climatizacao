@@ -248,6 +248,48 @@ a {
   inset: 0;
 }
 
+/* ===== SOBRE ===== */
+.sobre {
+  padding: 72px 0;
+  scroll-margin-top: 76px;
+}
+
+.sobre-conteudo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 56px;
+}
+
+.sobre h2 {
+  margin-bottom: 16px;
+  font-size: clamp(28px, 3.2vw, 38px);
+  line-height: 1.2;
+}
+
+.sobre p {
+  font-size: 18px;
+}
+
+.sobre-lista {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 24px;
+  list-style: none;
+}
+
+.sobre-lista strong {
+  display: block;
+  font-size: 20px;
+  line-height: 1.3;
+  color: var(--vermelho);
+}
+
+/* Fundo branco para separar do Sobre */
+.trabalhos {
+  background: white;
+}
+
 /* ===== TRABALHOS ===== */
 .trabalhos {
   padding: 72px 0;
@@ -418,6 +460,10 @@ a {
   .galeria {
     grid-template-columns: repeat(2, 1fr);
   }
+
+  .sobre {
+    scroll-margin-top: 110px;
+  }
 }
 
 @media (max-width: 760px) {
@@ -442,6 +488,15 @@ a {
   .contato-conteudo {
     flex-direction: column;
     align-items: stretch;
+    gap: 28px;
+  }
+
+  .sobre {
+    padding: 48px 0;
+  }
+
+  .sobre-conteudo {
+    grid-template-columns: 1fr;
     gap: 28px;
   }
 }
